@@ -90,7 +90,7 @@
     "react-hook-form": "^7.63.0",
     "react-router-dom": "^7.9.6",
     "recharts": "^3.6.0",
-    "semver": "^7.7.3",
+    "semver": "^7.8.6",
     "vite-plugin-monaco-editor": "^1.1.0",
     "yaml": "^2.8.2",
     "zod": "^4.1.13"
